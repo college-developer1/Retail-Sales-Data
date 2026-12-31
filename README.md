@@ -39,7 +39,7 @@ Present business insights through interactive visualizations.
 The dashboard provides an interactive and visually appealing interface with KPI cards, bar charts, line charts, donut charts, pie charts, and dynamic filters.
 
 Screenshots / Demos
-Show what the dashboard looks like.https:[Alt Text](//github.com/college-developer1/Retail-Sales-Data/blob/main/data.pbix) 
+Show what the dashboard looks like.https:[Dashboard](//github.com/college-developer1/Retail-Sales-Data/blob/main/data.pbix) 
 Example:![Dashboard Preview](https://github.com/college-developer1/Retail-Sales-Data/blob/main/Screenshot%20(1).png)
 
 🚀 Conclusion
